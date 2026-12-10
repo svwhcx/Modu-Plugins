@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "name": "Modu-Plugins",
+  "releases": [
+    {
+      "manifest": {
+        "schemaVersion": 1,
+        "id": "dev.modu.sample.viaToast",
+        "versionCode": 3,
+        "name": "Via 6.8.0 Toast 测试",
+        "description": "Via Activity 首次进入前台后显示 Toast，用于验证 LSPosed 动态加载。",
+        "versionName": "1.2",
+        "sdkApi": 1,
+        "minModuVersionCode": 1,
+        "targets": [
+          {
+            "packageName": "mark.via",
+            "minVersionCode": 20251024,
+            "maxVersionCode": 20251024,
+            "certificateSha256": [
+              "b5c0bfc3caee37b0b177b839c0b19b8dcbf23418d3ab93014437806f7d2203c2"
+            ],
+            "processes": [
+              "mark.via"
+            ],
+            "androidMin": 29,
+            "abis": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64",
+              "x86"
+            ]
+          }
+        ],
+        "engines": {
+          "xposed": {
+            "apiFamily": "moduLifecycle",
+            "phase": "applicationAttached",
+            "entryClass": "dev.modu.sample.ViaToastPlugin",
+            "dexFiles": [
+              "payload/xposed/classes.dex",
+              "payload/xposed/classes2.dex",
+              "payload/xposed/classes3.dex",
+              "payload/xposed/classes4.dex"
+            ]
+          }
+        }
+      },
+      "packageUrl": "packages/via-toast/via-6.8.0-toast-1.2.modu",
+      "sha256": "28fa83e60cf0689b6c033aa061261b7b90769362023761f9e204242b8a8f33a7"
+    }
+  ]
+}
