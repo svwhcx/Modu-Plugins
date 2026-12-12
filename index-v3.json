@@ -6,6 +6,24 @@
       "manifest": {
         "schemaVersion": 3,
         "engine": {
+          "entry": "dev.modu.sample.GlobalToastPlugin",
+          "type": "xposed",
+          "dexCount": 4
+        },
+        "scope": "global",
+        "name": "Modu 注入提示",
+        "description": "所选应用的主进程首次进入前台时，显示一次「Modu 注入已生效」。",
+        "id": "dev.modu.sample.globalToast",
+        "version": "1.0.0",
+        "versionCode": 1
+      },
+      "packageUrl": "packages/global-toast/global-toast-1.0.0.modu",
+      "sha256": "d129d027b8d7b61d401d201ac4e9d6f1a4363dd1df0c8ea8c2e9a38e947b4d93"
+    },
+    {
+      "manifest": {
+        "schemaVersion": 3,
+        "engine": {
           "entry": "dev.modu.sample.ViaToastPlugin",
           "type": "xposed",
           "dexCount": 4
