@@ -9,24 +9,22 @@
           "phase": "attach",
           "entry": "frida/main.js",
           "type": "frida",
-          "runtimeProfile": "modu-gadget-v1"
+          "runtimeProfile": "modu-frida-v1"
         },
-        "name": "Frida 环境探针",
-        "description": "开启后重启 Modu，验证本进程的 Gadget 和 JavaScript 运行环境",
-        "id": "dev.modu.sample.frida",
+        "name": "Via Frida 测试",
+        "description": "通过 FridaServer 注入 Via 主进程，仅在冷启动首次进入前台时显示一次「测试frida成功」，从后台返回不重复提示。",
+        "id": "dev.modu.sample.viaFridaToast",
         "version": "1.0",
         "targets": [
           {
-            "package": "dev.modu"
-          },
-          {
-            "package": "dev.modu.lab"
+            "package": "mark.via",
+            "versionCode": 20251024
           }
         ],
         "versionCode": 1
       },
-      "packageUrl": "packages/frida-probe/frida-probe-1.0.modu",
-      "sha256": "107064191067c0a48183dd2be198f4964d64220c4cd1c2dc9331dd6821e133c6"
+      "packageUrl": "packages/via-frida-toast/via-frida-toast-1.0.modu",
+      "sha256": "43e5c38c57068c3d866914c61c694318404dc11ffba9a59d22dec338065ec294"
     },
     {
       "manifest": {
