@@ -6,6 +6,30 @@
       "manifest": {
         "schemaVersion": 3,
         "engine": {
+          "phase": "spawn",
+          "entry": "frida/main.js",
+          "type": "frida",
+          "runtimeProfile": "modu-frida-v1"
+        },
+        "name": "Via Frida 测试",
+        "description": "Hook Via 主进程的 Activity.onResume，每次冷启动首次进入前台时提示「测试frida成功」，后台返回不重复。",
+        "id": "dev.modu.sample.viaFridaToast",
+        "version": "1.1",
+        "targets": [
+          {
+            "package": "mark.via",
+            "versionCode": 20251024
+          }
+        ],
+        "versionCode": 2
+      },
+      "packageUrl": "packages/via-frida-toast/via-frida-toast-1.1.modu",
+      "sha256": "42be001b3a36a0c6958671935179605c1d6b5a5f4205db3b51ca22338e764166"
+    },
+    {
+      "manifest": {
+        "schemaVersion": 3,
+        "engine": {
           "phase": "attach",
           "entry": "frida/main.js",
           "type": "frida",
