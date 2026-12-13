@@ -173,6 +173,33 @@
       },
       "packageUrl": "packages/via-toast/via-6.8.0-toast-1.2.modu",
       "sha256": "28fa83e60cf0689b6c033aa061261b7b90769362023761f9e204242b8a8f33a7"
+    },
+    {
+      "manifest": {
+        "schemaVersion": 3,
+        "engine": {
+          "phase": "attach",
+          "entry": "frida/main.js",
+          "type": "frida",
+          "runtimeProfile": "modu-frida-v1"
+        },
+        "name": "Modu Frida 启动 Toast",
+        "description": "仅在 Modu 主进程 Hook Activity.onResume，由 Frida 脚本直接调用 Toast.makeText().show()。",
+        "id": "dev.modu.sample.embeddedGumJsToast",
+        "version": "1.2",
+        "targets": [
+          {
+            "processes": [
+              "dev.modu"
+            ],
+            "package": "dev.modu",
+            "versionCode": 1
+          }
+        ],
+        "versionCode": 3
+      },
+      "packageUrl": "packages/modu-frida-startup-toast/modu-frida-startup-toast-1.2.modu",
+      "sha256": "da5958c685fbf2142f453f9f900bfae582cd8c1c120206495b65203e1de497fc"
     }
   ]
 }
