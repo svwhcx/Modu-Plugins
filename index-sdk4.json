@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "name": "Modu-Plugins",
+  "releases": [
+    {
+      "manifest": {
+        "sdkApi": 3,
+        "schemaVersion": 4,
+        "ui": {
+          "entry": "ui/index.bundle",
+          "runtime": "react-native-0.83.1"
+        },
+        "engine": {
+          "entry": "dev.modu.sample.button.ButtonPlugin",
+          "type": "xposed",
+          "dexCount": 4
+        },
+        "name": "按钮实验室",
+        "description": "只匹配 Modu 主进程的 ModuButton。首次启用或更新后重启一次 Modu，之后保存规则即可实时生效。",
+        "id": "dev.modu.sample.button",
+        "version": "1.2.1",
+        "targets": [
+          {
+            "processes": [
+              "dev.modu"
+            ],
+            "package": "dev.modu"
+          }
+        ],
+        "versionCode": 5
+      },
+      "packageUrl": "packages/button/button-1.2.1.modu",
+      "sha256": "abe89c3aa00cb92b86290aaf4392964e2b8a5bc164c883e5edf4112ea666a7df"
+    },
+    {
+      "manifest": {
+        "sdkApi": 4,
+        "schemaVersion": 4,
+        "ui": {
+          "entry": "ui/index.bundle",
+          "runtime": "react-native-0.83.1"
+        },
+        "engine": {
+          "entry": "dev.modu.sample.vialaunch.ViaLaunchPlugin",
+          "type": "xposed",
+          "dexCount": 4
+        },
+        "name": "Via 冷启动记录",
+        "description": "Via 主进程首次进入前台时提示一次，在插件页面查看最近 100 次打开时间。仅本地记录，不读取网页内容。更新或首次开启后重启 Via。",
+        "id": "dev.modu.sample.viaLaunch",
+        "version": "1.1.1",
+        "targets": [
+          {
+            "processes": [
+              "mark.via"
+            ],
+            "package": "mark.via",
+            "versionCode": 20251024
+          }
+        ],
+        "versionCode": 3
+      },
+      "packageUrl": "packages/via-launch/via-launch-1.1.1.modu",
+      "sha256": "46150f02d65c939e6e756b7edfeea72ae10aefd06d290bedab16dd6fdaefe5af"
+    }
+  ]
+}
