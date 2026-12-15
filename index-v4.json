@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "name": "Modu-Plugins",
+  "releases": [
+    {
+      "manifest": {
+        "sdkApi": 3,
+        "schemaVersion": 4,
+        "ui": {
+          "entry": "ui/index.bundle",
+          "runtime": "react-native-0.83.1"
+        },
+        "engine": {
+          "entry": "dev.modu.sample.button.ButtonPlugin",
+          "type": "xposed",
+          "dexCount": 4
+        },
+        "name": "按钮实验室",
+        "description": "只匹配 Modu 主进程的 ModuButton。首次启用或更新后重启一次 Modu，之后保存规则即可实时生效。",
+        "id": "dev.modu.sample.button",
+        "version": "1.2.1",
+        "targets": [
+          {
+            "processes": [
+              "dev.modu"
+            ],
+            "package": "dev.modu"
+          }
+        ],
+        "versionCode": 5
+      },
+      "packageUrl": "packages/button/button-1.2.1.modu",
+      "sha256": "abe89c3aa00cb92b86290aaf4392964e2b8a5bc164c883e5edf4112ea666a7df"
+    }
+  ]
+}
