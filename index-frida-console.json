@@ -6,10 +6,6 @@
       "manifest": {
         "sdkApi": 2,
         "schemaVersion": 4,
-        "ui": {
-          "entry": "ui/index.bundle",
-          "runtime": "react-native-0.83.1"
-        },
         "engine": {
           "phase": "attach",
           "entry": "frida/main.js",
@@ -19,7 +15,7 @@
         "name": "Frida 控制台",
         "description": "在插件页面查看、筛选和清空 console 日志。启用后重启 Modu，脚本会写入四条示例消息，五秒后再写一条。警告和错误仅作演示。",
         "id": "dev.modu.sample.console",
-        "version": "1.1.1",
+        "version": "1.1.2",
         "targets": [
           {
             "processes": [
@@ -28,10 +24,10 @@
             "package": "dev.modu"
           }
         ],
-        "versionCode": 3
+        "versionCode": 4
       },
-      "packageUrl": "packages/modu-frida-console/modu-frida-console-1.1.1.modu",
-      "sha256": "5c7dba17752c48c89c85088be84f060a60c134c2d5538cd25fc42404a7527217"
+      "packageUrl": "packages/modu-frida-console/modu-frida-console-1.1.2.modu",
+      "sha256": "16322eb808d745540abf970f6f8e82be21192b39592aa75872328215663f300a"
     }
   ]
 }
